@@ -1,50 +1,29 @@
-# Welcome to your Expo app 👋
+# 🐱 aScanner - AI-Powered Document Scanner
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**aScanner** is a smart, cross-platform mobile application built with **React Native** and **Expo**. It goes beyond traditional scanning by leveraging **Google's Gemini 2.5 Flash AI** to intelligently extract, translate, and summarize text from physical documents in real-time.
 
-## Get started
+## 🚀 Key Features
 
-1. Install dependencies
+* **AI-Powered Text Analysis:** Instantly understand and process scanned documents.
+* **Smart Translation:** Seamlessly translates extracted text between Azerbaijani and English.
+* **Instant Summarization:** Generates concise summaries of long, complex documents using Gemini AI.
+* **Modern UI/UX:** Features a sleek, custom dark theme with an intuitive tab-based navigation system.
+* **Cross-Platform:** Runs perfectly on both Android and iOS devices.
 
+## 🛠️ Tech Stack
+
+* **Framework:** React Native, Expo, Expo Router
+* **AI Engine:** Google Gemini API (2.5 Flash)
+* **Language:** TypeScript
+* **Styling:** Custom StyleSheet with adaptive theming
+
+## 📱 How to Run Locally
+
+1. Clone the repository:
    ```bash
+   git clone [https://github.com/YOUR_GITHUB_USERNAME/aScanner.git](https://github.com/YOUR_GITHUB_USERNAME/aScanner.git)
+2. Install dependencies:
    npm install
-   ```
-
-2. Start the app
-
-   ```bash
+3.Start the development server:
    npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Developed with passion for modern mobile engineering and artificial intelligence.
